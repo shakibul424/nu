@@ -1,10 +1,22 @@
 {
   "source": "https://www.nu.ac.bd/examination-notice.php",
   "category": "degree_pass",
-  "updated_at": 1797474655,
-  "total": 871,
-  "new_count": 0,
+  "updated_at": 1797517842,
+  "total": 873,
+  "new_count": 2,
   "notices": [
+    {
+      "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষার সংশোধিত সময়সূচি।",
+      "date": "December 17, 2026",
+      "date_iso": "2026-12-17",
+      "url": "https://www.nu.ac.bd/uploads/notices/notice_6197_pub_date_17122026.pdf"
+    },
+    {
+      "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষার সময়সূচি।",
+      "date": "December 17, 2026",
+      "date_iso": "2026-12-17",
+      "url": "https://www.nu.ac.bd/uploads/notices/notice_6186_pub_date_17122026.pdf"
+    },
     {
       "title": "২০২৪ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষায় অসদুপায় অবলম্বনকারী পরীক্ষার্থীদের বিরুদ্ধে শাস্তিমূলক ব্যবস্থা গ্রহণ সংক্রান্ত পরীক্ষা শৃঙ্খলা কমিটির কার্যবিবরণী।",
       "date": "December 13, 2026",
